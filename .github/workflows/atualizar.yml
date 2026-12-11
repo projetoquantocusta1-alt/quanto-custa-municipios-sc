@@ -2,7 +2,7 @@ name: Atualizar prefeituras de Santa Catarina
 
 on:
   schedule:
-    - cron: "27 6 * * *"     # todo dia às 03:27 (horário de Brasília): SICONFI
+    - cron: "27 */2 * * *"   # a cada 2 horas (coleta contínua): SICONFI
     - cron: "43 7 * * 0"     # domingo às 04:43: também TSE, IBGE e IPCA
   workflow_dispatch:
     inputs:
